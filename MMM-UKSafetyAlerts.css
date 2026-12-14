@@ -1,0 +1,9 @@
+.uksa {text-align:left; font-size:16px; line-height:1.35; font-weight:300; overflow-wrap:anywhere; max-width:100%;} .uksa-type,.uksa-meta,.uksa-warning {font-size:12px; color:#999;} .uksa-type{text-transform:uppercase;} .uksa-title{font-size:16px;font-weight:300;color:#ddd;margin:5px 0;} .uksa-risk,.uksa-advice{margin:4px 0;} .uksa.colors .uksa-type,.uksa.colors .uksa-warning{color:#d5b16b;} .uksa.colors .uksa-hazard{color:#ef9292;} .uksa-meta{margin-top:5px;}
+
+.uksa-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.uksa-count{font-size:12px;color:#999;white-space:nowrap;}
+
+.module.MMM-UKSafetyAlerts .module-header {text-align:left !important;}
+.uksa-risk,.uksa-advice,.uksa-hazard{font-size:13px;line-height:1.35;color:#bbb;}
+.uksa-hazard{margin:4px 0;}
+
+.uksa-risk + .uksa-advice {margin-top:8px;}
