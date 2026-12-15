@@ -1,1 +1,30 @@
-{"name":"mmm-uksafetyalerts","version":"1.0.0","description":"Official UK food and consumer product safety notices for MagicMirror²","author":"TouaregWarrior","license":"MIT","keywords":["magicmirror","recalls","safety","food","uk"],"scripts":{"test":"node --test"},"dependencies":{"fast-xml-parser":"^5.3.0"},"engines":{"node":">=20"}}
+{
+  "name":"mmm-uksafetyalerts",
+  "version":"1.0.0",
+  "author":"TouaregWarrior",
+  "description":"Official UK food and consumer product safety notices for MagicMirror²",
+  "keywords":[
+    "recalls",
+    "safety",
+    "food",
+    "uk"
+  ],
+  "license":"MIT",
+  "homepage": "https://github.com/TouaregWarrior/mmm-uksafetyalerts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/mmm-uksafetyalerts"
+  },
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/mmm-uksafetyalerts/issues"
+  },
+  "scripts":{
+    "test":"node --test"
+  },
+  "dependencies":{
+    "fast-xml-parser":"^5.3.0"
+  },
+  "engines":{
+    "node":">=20"
+  }
+}
